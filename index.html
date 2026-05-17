@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food blog</title>
+    <link rel="stylesheet" href="style3.css" />
+    <style>
+      body {
+        font-family:
+          "Times New Roman",
+          Georgia,
+          Serif 400;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Playfair Display";
+        letter-spacing: 5px;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- -------------------header------------------  -->
+    <header>
+      <div
+        class="logo"
+        style="
+          font-family: &quot;Times New Roman 400&quot;, serif, Georgia;
+          letter-spacing: 4px;
+          font-size: 15px;
+          font-weight: 400;
+        "
+      >
+        Gourmet au Catering
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
+      </div>
+      <nav class="navbar">
+        <a href="#about" style="padding-right: 17px">About</a>
+        <a href="#menu" style="padding-right: 17px">Menu</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      
+    </header>
+
+    <!-- -------------main body------------ -->
+    <!-- -----------------banner section------------- -->
+    <section class="banner">
+      <div class="container">
+        <img src="images/hamburger.jpg" alt="burger" />
+      </div>
+    </section> 
+
+  </div>
+</section>
+
+
+
+    <!-- ---------------about catering section----------------- -->
+    <section class="about" id="about">
+      <div class="flex-image">
+        <img src="images/tablesetting2.jpg" alt="toast" />
+      </div>
+      <div class="text-paragraph">
+        <h2>About Catering</h2>
+        <h3>Tradition since 1889</h3>
+        <p style="color: #fff;">
+          The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor
+          sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed
+          do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+          ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit
+          in voluptate velit esse cillum dolore eu fugiat nulla pariatur.We only
+          use seasonal ingredients.
+        </p>
+        <br />
+        <p style="color: gray">
+          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+          officia deserunt mollit anim id est laborum consectetur adipiscing
+          elit, sed do eiusmod temporincididunt ut labore et dolore magna
+          aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+          laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+      </div>
+    </section>
+    <!-- ----------------------menu section--------------------  -->
+    <section class="menu" id="menu">
+      <div class="flex-image2">
+        <img src="images/tablesetting.jpg" alt="chicken" />
+      </div>
+      <div class="text">
+        <h2>Our Menu</h2>
+        <h3>Bread Basket</h3>
+        <p>chicken wings chicken wings</p>
+        <h3>Honey Almond Granola with Fruits</h3>
+        <p>hot dogs and baloni chicken and macaroni</p>
+        <h3>Belgian Waffle</h3>
+        <p>cause i know i can treat you better</p>
+        <h3>Scrambled Eggs</h3>
+        <p>better than he can</p>
+        <h3>Blueberry Pancakes</h3>
+        <p>promise i'll never let you down</p>
+      </div>
+      
+    </section>
+    <!-- ----------------contact section------------- -->
+    <section class="contact" id="contact">
+      <h2>Contact Us</h2>
+      <p>
+        give me a sign take my hand we'll be fine promise i'll never let you
+        down
+      </p>
+      <p>
+        just know that you dont have to do this alone promise i'll never let you
+        down
+      </p>
+      <p>
+        cause i know i can treat you better than he can and anyone like you
+        deserves a gentleman
+      </p>
+
+      <form action="">
+        <input type="text" placeholder="Name" required name="Name" />
+        <br />
+        <input
+          type="text"
+          placeholder="How many people"
+          required
+          name="no.of people"
+        />
+        <br />
+        <input
+          type="text"
+          placeholder="Special requirements"
+          required
+          name="requirements"
+        />
+        <br />
+        <input
+          type="datetime-local"
+          placeholder="time and date"
+          required
+          name="time"
+          value="datetime-local"
+        />
+        <br />
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- ---------------------footer------------------------- -->
+    <footer>
+      <p style="color: #fff;">Powered by w3c</p>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".navbar").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

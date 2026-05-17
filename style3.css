@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #181A1B;
+}
+
+/* ---------------header-------------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 32px;
+    background-color: #181A1B;
+    color: white;
+    position: fixed;
+    width: 100%;
+    line-height: 23px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+}
+
+/* ----------------navbar------------------ */
+.navbar {
+    display: flex;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    letter-spacing: 4px;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #555;
+}
+
+/* hide hamburger by default */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: white;
+}
+
+/* -------------------banner---------------- */
+
+.container img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* -------------------about---------------- */
+.about {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 64px 0;
+    border-bottom: 1px solid gray;
+    max-width: 1056px;
+    margin: auto;
+}
+
+.flex-image img,
+.flex-image2 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 4px;
+    opacity: 0.75;
+}
+
+.text-paragraph {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.text-paragraph h2 {
+    font-size: 36px;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.text-paragraph h3 {
+    font-size: 18px;
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.text-paragraph p {
+    line-height: 27px;
+    font-size: 18px;
+}
+
+/* -------------------menu---------------- */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 90px 0;
+    border-bottom: 1px solid gray;
+    max-width: 1056px;
+    margin: auto;
+}
+
+.about,
+.menu,
+.contact {
+    max-width: 1056px !important;
+    width: 90% !important;
+    margin: auto !important;
+}
+
+.flex-image2 {
+    order: 2;
+}
+
+.text {
+    flex: 1;
+}
+
+.text h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.text h3 {
+    padding-bottom: 15px;
+}
+
+.text p {
+    padding-bottom: 40px;
+    color: gray;
+}
+
+/* ----------------contact---------------- */
+.contact {
+    padding: 100px 0px;
+    max-width: 1056px;
+    margin: auto;
+}
+
+.contact h2 {
+    padding-bottom: 40px;
+}
+
+.contact p {
+    padding-bottom: 20px;
+    color: #ccc;
+}
+
+form input {
+    width: 100%;
+    height: 55px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    background-color: #333;
+}
+
+.btn {
+    padding: 12px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #555;
+}
+
+/* ----------------footer---------------- */
+footer {
+    background-color: #202324;
+    padding: 50px;
+    text-align: center;
+}
+
+footer p {
+    background-color: #202324;
+}
+
+.flex-image,
+.flex-image2 {
+    max-width: 100%;
+}
+
+/* ----------------responsive---------------- */
+
+/* tablet */
+@media screen and (max-width: 1024px) {
+
+    header {
+        padding: 0 20px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+}
+
+/* mobile */
+@media screen and (max-width: 768px) {
+
+    header {
+        height: 60px;
+        padding: 0 16px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 60px;
+        right: 16px;
+        width: 180px;
+        display: none;
+        flex-direction: column;
+        background-color: #181A1B;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        padding: 12px;
+        border-bottom: 1px solid #333;
+    }
+
+    .about,
+    .menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .flex-image,
+    .flex-image2 {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .text,
+    .text-paragraph {
+        width: 100%;
+        padding: 0;
+    }
+
+    .container img {
+        height: 100vh !important;
+    }
+
+}
+
+/* small mobile */
+/* @media (max-width< 480px) {
+
+    .text h2,
+    .text-paragraph h2 {
+        font-size: 24px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+    .banner{
+    }
+} */
+
+@media screen and (max-width: 767px) {
+    .container img {
+        height: 70vh !important;
+        object-position: 40% center;
+        object-fit: cover;
+    }
+}
